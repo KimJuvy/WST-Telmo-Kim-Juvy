@@ -4,8 +4,14 @@ Activity Title:
 
 List of Installed Development Tools
 1. Visual Studio Code
-2. Postman
-3. 
+2. Git
+3. Github
+4. PHP
+5. Composer
+6. Laravel
+7. MySQL
+8. Node.js and npm
+9. Web Browser
 
 Screenshots of Development Tools
 Summary of Web Application Analysis
