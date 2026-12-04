@@ -18,7 +18,7 @@ Activity Title:
 1. Development Environment Verification
     ![CMD](screenshots/CMD.png)
 2. Visual Studio code
-    ![Visual Studio code](screenshoots/Visual-studio-code.png)
+    ![Visual-Studio-Code](screenshots/Visual-studio-code.png)
 4. Github
     ![Github](screenshots/github.png)
    
