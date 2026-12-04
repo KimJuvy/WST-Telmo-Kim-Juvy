@@ -10,7 +10,9 @@ List of Installed Development Tools
 Screenshots of Development Tools
 Summary of Web Application Analysis
 Web Architecture Diagram
+
 Brief Explanation of the Web Architecture
+
 Learning Reflection
 
 For the learning reflection, answer the following questions:
