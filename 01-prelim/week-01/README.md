@@ -10,10 +10,16 @@ List of Installed Development Tools
 5. Composer
 6. Laravel
 7. MySQL
-8. Node.js and npm
-9. Web Browser
+8. Node.js
+9. Npm
+10. Web Browser
 
 Screenshots of Development Tools
+1. Development Environment Verification
+
+2. Visual Studio code
+   
+4. Git
 Summary of Web Application Analysis
 Web Architecture Diagram
 
