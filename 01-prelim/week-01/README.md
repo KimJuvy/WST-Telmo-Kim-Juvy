@@ -16,9 +16,9 @@ Activity Title:
 
 #Screenshots of Development Tools#
 1. Development Environment Verification
-
+    
 2. Visual Studio code
-   
+    ![Visual Studio code](screenshoots/Visual-studio-code.png)
 4. Git
    
 #Summary of Web Application Analysis#
